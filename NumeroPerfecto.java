@@ -3,30 +3,23 @@ import java.util.Scanner;
 public class NumeroPerfecto {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
-        System.out.print("Ingrese un numero = ");
-        int n = sc.nextInt();
+        System.out.print("Número: ");
+        int num = sc.nextInt();
 
         int suma = 0;
-
-
-        for (int i = 1; i < n; i++) {
-
-            if (n % i == 0) {
-
+        for (int i = 1; i < num; i++) {
+            if (num % i == 0) {
                 suma += i;
             }
         }
 
-        if (suma == n) {
-            
-            System.out.println(n + " Correcto es un numero perfecto ");
+        boolean perfecto = (suma == num);
 
+        if (perfecto) {
+            System.out.println(num + " es un número perfecto ✔");
         } else {
-
-            System.out.println(n + "Error no es un numero perfecto ");
+            System.out.println(num + " no es perfecto ❌");
         }
-
-                sc.close();
+        sc.close();
     }
 }
